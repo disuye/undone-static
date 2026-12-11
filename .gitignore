@@ -1,6 +1,7 @@
 .DS_Store
 .vscode
 _construction/
+_archive/
 index-content.html
 assets/ignore/
 audio.html
